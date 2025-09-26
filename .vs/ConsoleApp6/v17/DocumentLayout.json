@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\ConsoleApp6\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{717A82B7-1519-45E2-91B6-8A5C31D8A11E}|ConsoleApp6.csproj|C:\\Users\\HP\\source\\repos\\ConsoleApp6\\enemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{717A82B7-1519-45E2-91B6-8A5C31D8A11E}|ConsoleApp6.csproj|c:\\users\\hp\\source\\repos\\consoleapp6\\enemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{717A82B7-1519-45E2-91B6-8A5C31D8A11E}|ConsoleApp6.csproj|solutionrelative:enemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -11,7 +11,7 @@
       "RelativeMoniker": "D:0:0:{717A82B7-1519-45E2-91B6-8A5C31D8A11E}|ConsoleApp6.csproj|solutionrelative:jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{717A82B7-1519-45E2-91B6-8A5C31D8A11E}|ConsoleApp6.csproj|c:\\users\\hp\\source\\repos\\consoleapp6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{717A82B7-1519-45E2-91B6-8A5C31D8A11E}|ConsoleApp6.csproj|C:\\Users\\HP\\source\\repos\\ConsoleApp6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{717A82B7-1519-45E2-91B6-8A5C31D8A11E}|ConsoleApp6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "Enemigo.cs",
               "ToolTip": "C:\\Users\\HP\\source\\repos\\ConsoleApp6\\Enemigo.cs",
               "RelativeToolTip": "Enemigo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-23T01:19:30.399Z",
               "EditorCaption": ""
@@ -45,7 +45,7 @@
               "RelativeDocumentMoniker": "Jugador.cs",
               "ToolTip": "C:\\Users\\HP\\source\\repos\\ConsoleApp6\\Jugador.cs",
               "RelativeToolTip": "Jugador.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-23T00:52:27.433Z",
               "EditorCaption": ""
@@ -58,7 +58,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\HP\\source\\repos\\ConsoleApp6\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAYwIMAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAYwG8AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-23T00:16:58.138Z",
               "EditorCaption": ""
